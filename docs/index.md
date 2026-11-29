@@ -36,6 +36,8 @@ The pipeline records execution details in a project log.
 These results demonstrate that the project environment
 can execute the example application.
 
+![Terminal showing the successful pipeline run](images/pipeline-run.png)
+
 ## Interpretation
 
 A working development environment is a prerequisite
@@ -54,6 +56,7 @@ anomaly detection, monitoring, and system assessment.
 
 ## Project Links
 
+- [Original example](https://github.com/denisecase/cintel-01-getting-started)
 - [GitHub Repository](https://github.com/jrwebb7/cintel-01-getting-started-custom)
 - [Example Pipeline](https://github.com/jrwebb7/cintel-01-getting-started-custom/blob/main/src/cintel/pipeline.py)
 

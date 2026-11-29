@@ -75,6 +75,8 @@ A `project.log` file is created in the project root.
 This confirms that the Python pipeline executes
 and the logging system works.
 
+![Terminal showing the successful pipeline run](docs/images/pipeline-run.png)
+
 ## Verification
 
 Run the automated tests:
@@ -184,6 +186,7 @@ testing, documentation, and code quality.
 
 ## Links
 
+- [Original example](https://github.com/denisecase/cintel-01-getting-started)
 - [Hosted Documentation](https://jrwebb7.github.io/cintel-01-getting-started-custom/)
 - [Professional Python Workflow Guide](https://denisecase.github.io/pro-analytics-02/)
 - [Citation](CITATION.cff)
